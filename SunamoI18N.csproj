@@ -12,6 +12,7 @@
     <PackageReference Include="SunamoStringParts" Version="24.1.23.6" />
     <PackageReference Include="SunamoThisApp" Version="24.1.14.1" />
     <PackageReference Include="SunamoValues" Version="24.1.23.1" />
+    <PackageReference Include="SunamoXlfKeys" Version="24.2.6.1" />
   </ItemGroup>
   <ItemGroup>
     <Compile Update="ResourcesDuo.Designer.cs">
